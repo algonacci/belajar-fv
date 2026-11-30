@@ -35,3 +35,5 @@ console.assert(calculateDiscount(100000, 20) === 80000);
 console.assert(calculateDiscount(50000, 0) === 50000);
 console.assert(calculateDiscount(50000, 100) === 0);
 console.assert(calculateDiscount(999, 10) === 900);
+
+module.exports = { calculateDiscount };

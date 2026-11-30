@@ -4,6 +4,7 @@
   "description": "pake bend",
   "main": "index.js",
   "scripts": {
+    "conformance": "node conformance/check.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
