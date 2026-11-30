@@ -27,13 +27,15 @@ function calculateDiscount(price, discount) {
   return finalPrice;
 }
 
-// Example
-console.log(calculateDiscount(100000, 20));
-// 80000
+// Examples run only with `node main.js`, not when the adapter loads this file.
+if (require.main === module) {
+  console.log(calculateDiscount(100000, 20));
+  // 80000
 
-console.assert(calculateDiscount(100000, 20) === 80000);
-console.assert(calculateDiscount(50000, 0) === 50000);
-console.assert(calculateDiscount(50000, 100) === 0);
-console.assert(calculateDiscount(999, 10) === 900);
+  console.assert(calculateDiscount(100000, 20) === 80000);
+  console.assert(calculateDiscount(50000, 0) === 50000);
+  console.assert(calculateDiscount(50000, 100) === 0);
+  console.assert(calculateDiscount(999, 10) === 900);
+}
 
 module.exports = { calculateDiscount };

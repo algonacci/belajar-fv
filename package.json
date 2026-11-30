@@ -2,10 +2,11 @@
   "name": "belajar-fv",
   "version": "1.0.0",
   "description": "pake bend",
-  "main": "index.js",
   "scripts": {
-    "conformance": "node conformance/check.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "npm run proof && npm run conformance && npm run bugs",
+    "proof": "node tools/proof.js",
+    "conformance": "node tools/conformance.js",
+    "bugs": "node tools/bugs.js"
   },
   "repository": {
     "type": "git",

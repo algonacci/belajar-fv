@@ -46,6 +46,14 @@ law conserves_price:
   for valid: {Nat.is_le(discount, 100n) == True{} : Bool}
   {Nat.add(Discount.final_price(price, discount), Discount.discount_amount(price, discount)) == price : Nat}
 
+# Invariant: a bigger discount never makes the final price higher.
+law bigger_discount_never_costs_more:
+  for +price: Nat
+  for +small: Nat
+  for +big: Nat
+  for ordered: {Nat.is_le(small, big) == True{} : Bool}
+  {Nat.is_le(Discount.final_price(price, big), Discount.final_price(price, small)) == True{} : Bool}
+
 # Assertion: one concrete case.
 law twenty_percent_of_100:
   {Discount.calculate_discount(100n, 20n) == Some{80n} : Maybe<&2, Nat>}

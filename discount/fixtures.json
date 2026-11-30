@@ -1,0 +1,13 @@
+[
+  { "name": "diskon 20%", "input": [100000, 20], "expect": 80000 },
+  { "name": "diskon 0%", "input": [50000, 0], "expect": 50000 },
+  { "name": "diskon 100%", "input": [50000, 100], "expect": 0 },
+  { "name": "dibulatkan ke bawah", "input": [999, 10], "expect": 900 },
+  { "name": "contoh cheat", "input": [2, 50], "expect": 1 },
+  { "name": "diskon 101%", "input": [100000, 101], "expect": "rejected" },
+  { "name": "harga negatif", "input": [-1, 10], "expect": "rejected" },
+  { "name": "diskon negatif", "input": [100000, -10], "expect": "rejected" },
+  { "name": "harga desimal", "input": [0.5, 10], "expect": "rejected" },
+  { "name": "harga string", "input": ["100000", 20], "expect": "rejected" },
+  { "name": "harga terlalu besar", "input": [9007199254740991, 50], "expect": "rejected" }
+]
