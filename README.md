@@ -87,8 +87,8 @@ flowchart TD
   C --> T["Program sudah dites,<br/>belum terbukti"]
 ```
 
-Jalur atas adalah **proof**: berlaku untuk semua input yang memenuhi syarat
-law. Jalur bawah adalah **testing**: hanya berlaku untuk input yang dicoba.
+Jalur kiri adalah **proof**: berlaku untuk semua input yang memenuhi syarat
+law. Jalur kanan adalah **testing**: hanya berlaku untuk input yang dicoba.
 
 #### Satu kali pengecekan
 
